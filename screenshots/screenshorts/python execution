@@ -1,0 +1,148 @@
+# Python Execution and Data Processing
+
+## 1. Introduction
+
+The Python module of the Banking Transaction Intelligence project is responsible for exploring, cleaning, processing, and validating banking datasets before they are imported into the MySQL database.
+
+Python libraries such as Pandas and NumPy are used to perform data manipulation and preprocessing operations.
+
+## 2. Environment Setup
+
+**Requirements:**
+- Python 3.10
+- Visual Studio Code
+- Pandas
+- NumPy
+- Tabulate
+
+Install the required dependencies using:
+
+```bash
+pip install -r requirements.txt
+```
+
+## 3. Execution Procedure
+
+The Python data-processing module consists of three scripts executed sequentially.
+
+### Step 1: Data Exploration
+
+**Script:** `01_explore_data.py`
+
+**Execution command:**
+
+```bash
+python python/01_explore_data.py
+```
+
+**Operations performed:**
+- Reads the four raw banking datasets.
+- Displays dataset dimensions and column names.
+- Identifies missing values.
+- Detects duplicate records.
+- Checks repeated primary identifiers.
+- Displays sample records for initial inspection.
+
+**Output:** A summary of the structure and quality of the raw datasets.
+
+### Step 2: Data Cleaning and Preprocessing
+
+**Script:** `02_data_cleaning.py`
+
+**Execution command:**
+
+```bash
+python python/02_data_cleaning.py
+```
+
+**Operations performed:**
+- Removes exact duplicate records.
+- Identifies conflicting duplicate identifiers.
+- Standardizes categorical values.
+- Normalizes date and time formats.
+- Validates transaction amounts.
+- Checks customer and account references.
+- Separates valid, incomplete, and invalid records.
+- Generates a data quality report.
+
+**Output locations:**
+- `data/cleaned/` – Processed datasets.
+- `data/rejected/` – Rejected records with reasons.
+- `reports/data_quality_report.md` – Data quality summary.
+
+### Step 3: Data Verification
+
+**Script:** `03_verify_data.py`
+
+**Execution command:**
+
+```bash
+python python/03_verify_data.py
+```
+
+**Operations performed:**
+- Checks uniqueness of primary identifiers.
+- Validates customer and account relationships.
+- Validates account and branch relationships.
+- Checks transaction-to-account references.
+- Ensures transaction amounts are positive.
+- Displays PASS or FAIL for each validation check.
+
+**Output:** Verification results confirming whether the cleaned datasets satisfy the defined validation conditions.
+
+## 4. Data Cleaning Summary
+
+The original execution produced the following results:
+
+| Dataset | Original Records | Cleaned Records | Rejected Records |
+|---|---:|---:|---:|
+| Customers | 206 | 200 | 6 |
+| Branches | 10 | 10 | 0 |
+| Accounts | 264 | 257 | 7 |
+| Transactions | 6,182 | 5,970 | 212 |
+| **Total** | **6,662** | **6,437** | **225** |
+
+These figures represent the original execution documented for the project.
+
+## 5. Execution Workflow
+
+```text
+Raw CSV Datasets
+       |
+       v
+Data Exploration
+       |
+       v
+Data Cleaning
+       |
+       v
+Valid and Rejected Records
+       |
+       v
+Data Verification
+       |
+       v
+Cleaned Datasets
+       |
+       v
+MySQL Database Loading
+```
+
+## 6. Execution Results
+
+The Python processing stage produces four cleaned datasets:
+
+- `customers_clean.csv`
+- `accounts_clean.csv`
+- `branches_clean.csv`
+- `transactions_clean.csv`
+
+Rejected records are retained separately to maintain data traceability and support further investigation.
+
+Successful verification confirms that the cleaned data meets the defined identifier, reference, and transaction amount validation checks.
+
+## 7. Conclusion
+
+The Python data-processing module establishes the foundation for the Banking Transaction Intelligence project by transforming raw banking datasets into structured and validated data.
+
+Through systematic data exploration, cleaning, and verification, the module improves data consistency and prepares the datasets for relational database storage and subsequent SQL-based transaction investigation.
