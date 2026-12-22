@@ -1,0 +1,8 @@
+account_id,customer_id,account_type,branch_name,account_open_date,account_status,available_balance
+ACC100049,CUST0038,Savings,Delhi - Connaught Place,2026-01-31,Active,
+ACC100091,,Savings,Pune - Koregaon Park,2017-07-07,Active,124146.46
+ACC100139,CUST9002,Savings,Bengaluru - MG Road,2019-03-29,Active,29959.27
+ACC100211,CUST0160,Savings,Chennai - T Nagar,2024-06-16,Active,
+ACC100242,CUST9003,Current,Kolkata - Salt Lake,2024-10-30,Active,530422.94
+ACC100243,CUST9001,Savings,Delhi - Connaught Place,2019-04-03,Active,131640.71
+ACC100262,,Savings,Hyderabad - Banjara Hills,2020-10-05,Active,14927.12

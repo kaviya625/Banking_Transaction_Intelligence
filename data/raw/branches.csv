@@ -1,0 +1,11 @@
+branch_id,branch_name,city,state,branch_manager
+BR001,Bengaluru - MG Road,Bangalore,KARNATAKA,Suresh Rao
+BR002,Mumbai - Andheri,Mumbai ,Maharashtra,Anita Deshmukh
+BR003,Delhi - Connaught Place,Delhi,Delhi,Vikram Malhotra
+BR004,Chennai - T Nagar,Chennai,Tamil Nadu,Lakshmi Iyer
+BR005,Hyderabad - Banjara Hills,Hyderabad,Telangana,Farhan Qureshi
+BR006,Kolkata - Salt Lake,Kolkata,West Bengal,Sourav Ghosh
+BR007,Pune - Koregaon Park,Pune,Maharashtra,Neha Kulkarni
+BR008,Ahmedabad - CG Road,Ahmedabad,gujarat,Hardik Patel
+BR009,Jaipur - MI Road,Jaipur,Rajasthan,Meena Sharma
+BR010,Kochi - Marine Drive,Kochi,Kerala,Thomas Mathew

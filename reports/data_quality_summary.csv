@@ -1,0 +1,5 @@
+Dataset,Original Records,Cleaned Records,Rejected Records
+Customers,206,200,6
+Branches,10,10,0
+Accounts,264,257,7
+Transactions,6182,5970,212

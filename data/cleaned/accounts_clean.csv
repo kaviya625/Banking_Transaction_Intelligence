@@ -1,0 +1,258 @@
+account_id,customer_id,account_type,branch_name,account_open_date,account_status,available_balance
+ACC100001,CUST0001,Savings,Hyderabad - Banjara Hills,2026-08-19,Active,35817.42
+ACC100002,CUST0002,Current,Hyderabad - Banjara Hills,2017-12-04,Active,272805.44
+ACC100003,CUST0002,Current,Hyderabad - Banjara Hills,2017-07-13,Active,39867.08
+ACC100004,CUST0003,Savings,Hyderabad - Banjara Hills,2023-02-03,Inactive,256836.39
+ACC100005,CUST0004,Current,Ahmedabad - CG Road,2026-05-18,Active,390219.73
+ACC100006,CUST0005,Current,Kolkata - Salt Lake,2016-07-26,Active,168916.07
+ACC100007,CUST0005,Savings,Kolkata - Salt Lake,2016-02-21,Active,55229.12
+ACC100008,CUST0006,Savings,Hyderabad - Banjara Hills,2021-12-10,Active,96129.53
+ACC100009,CUST0006,Savings,Hyderabad - Banjara Hills,2022-02-03,Inactive,57475.02
+ACC100010,CUST0007,Savings,Jaipur - MI Road,2023-05-04,Active,59675.81
+ACC100011,CUST0008,Savings,Delhi - Connaught Place,2026-09-25,Active,139812.99
+ACC100012,CUST0009,Current,Jaipur - MI Road,2017-07-18,Active,349142.24
+ACC100013,CUST0010,Current,Mumbai - Andheri,2026-06-03,Active,207375.17
+ACC100014,CUST0011,Current,Kolkata - Salt Lake,2021-11-14,Active,203428.75
+ACC100015,CUST0012,Current,Hyderabad - Banjara Hills,2015-10-27,Active,253932.74
+ACC100016,CUST0012,Savings,Hyderabad - Banjara Hills,2015-08-25,Active,42082.34
+ACC100017,CUST0013,Savings,Chennai - T Nagar,2025-01-19,Active,50849.46
+ACC100018,CUST0013,Current,Chennai - T Nagar,2025-02-18,Active,359846.98
+ACC100019,CUST0014,Savings,Jaipur - MI Road,2016-05-04,Active,65027.5
+ACC100020,CUST0014,Savings,Jaipur - MI Road,2016-03-18,Active,21226.73
+ACC100021,CUST0015,Savings,Chennai - T Nagar,2017-04-08,Active,47593.39
+ACC100022,CUST0016,Savings,Chennai - T Nagar,2017-10-09,Active,132053.11
+ACC100023,CUST0017,Current,Pune - Koregaon Park,2023-02-26,Active,178250.56
+ACC100024,CUST0018,Savings,Bengaluru - MG Road,2021-02-06,Inactive,63968.14
+ACC100025,CUST0019,Current,Mumbai - Andheri,2022-07-18,Active,391465.62
+ACC100026,CUST0020,Savings,Bengaluru - MG Road,2023-02-09,Active,377810.97
+ACC100027,CUST0020,Savings,Bengaluru - MG Road,2023-01-23,Active,38489.09
+ACC100028,CUST0021,Current,Hyderabad - Banjara Hills,2020-12-19,Active,739246.08
+ACC100029,CUST0021,Savings,Hyderabad - Banjara Hills,2020-12-24,Active,24172.93
+ACC100030,CUST0022,Current,Ahmedabad CG Road,2022-09-14,Active,257166.72
+ACC100031,CUST0023,Savings,Bengaluru - MG Road,2018-02-02,Active,25525.25
+ACC100032,CUST0024,Current,Delhi - Connaught Place,2021-01-11,Active,741412.45
+ACC100033,CUST0025,Savings,Chennai - T Nagar,2026-09-25,Active,154899.33
+ACC100034,CUST0026,Savings,Jaipur - MI Road,2020-05-13,Active,203606.63
+ACC100035,CUST0027,Savings,Mumbai - Andheri,2018-06-22,Active,32959.02
+ACC100036,CUST0028,Savings,Kochi - Marine Drive,2015-06-25,Active,135415.01
+ACC100037,CUST0028,Savings,Kochi - Marine Drive,2015-06-06,Active,45838.88
+ACC100038,CUST0029,Current,Kolkata - Salt Lake,2022-12-01,Active,145561.39
+ACC100039,CUST0029,Savings,Kolkata - Salt Lake,2022-08-24,Active,115368.12
+ACC100040,CUST0030,Savings,Mumbai - Andheri,2015-07-02,Blocked,160981.76
+ACC100041,CUST0031,Savings,Ahmedabad - CG Road,2026-09-25,Active,87902.03
+ACC100042,CUST0031,Current,Ahmedabad - CG Road,2026-09-25,Active,124842.92
+ACC100043,CUST0032,Savings,Kochi - Marine Drive,2026-02-07,Active,34778.86
+ACC100044,CUST0033,Savings,Ahmedabad - CG Road,2025-04-06,Active,268306.52
+ACC100045,CUST0034,Savings,Mumbai - Andheri,2026-07-09,Active,124810.43
+ACC100046,CUST0035,Savings,Kolkata - Salt Lake,2017-12-29,Active,139770.23
+ACC100047,CUST0036,Savings,Chennai - T Nagar,2017-11-30,Active,521852.01
+ACC100048,CUST0037,Savings,Chennai - T Nagar,2024-10-08,Active,35091.82
+ACC100050,CUST0039,Current,Chennai - T Nagar,2017-02-11,Active,3744569.89
+ACC100051,CUST0040,Savings,Delhi - Connaught Place,2018-06-18,Active,313819.04
+ACC100052,CUST0041,Current,Hyderabad - Banjara Hills,2020-10-11,Inactive,462497.24
+ACC100053,CUST0042,Savings,Chennai - T Nagar,2024-05-08,Active,40237.72
+ACC100054,CUST0043,Current,Mumbai - Andheri,2022-09-02,Active,537689.79
+ACC100055,CUST0044,Current,Kochi - Marine Drive,2015-11-18,Active,147499.06
+ACC100056,CUST0044,Current,Kochi - Marine Drive,2016-01-03,Active,215456.5
+ACC100057,CUST0045,Savings,Delhi - Connaught Place,2024-01-21,Active,56309.03
+ACC100058,CUST0045,Savings,Delhi - Connaught Place,2024-01-12,Active,94414.22
+ACC100059,CUST0046,Savings,Delhi - Connaught Place,2019-05-02,Active,233110.98
+ACC100060,CUST0047,Current,Goa - Panaji,2022-01-11,Active,133248.93
+ACC100061,CUST0047,Savings,Jaipur - MI Road,2022-04-01,Active,30125.78
+ACC100062,CUST0048,Current,Delhi - Connaught Place,2021-04-04,Active,89084.36
+ACC100063,CUST0048,Savings,Delhi - Connaught Place,2021-03-05,Active,30593.73
+ACC100064,CUST0049,Current,Mumbai - Andheri,2018-10-16,Active,60597.4
+ACC100065,CUST0050,Savings,Bengaluru - MG Road,2017-11-07,Active,32156.16
+ACC100066,CUST0051,Savings,Hyderabad - Banjara Hills,2021-05-18,Active,234201.95
+ACC100067,CUST0052,Savings,Chennai - T Nagar,2023-06-10,Active,42873.93
+ACC100068,CUST0053,Savings,Jaipur - MI Road,2021-08-04,Active,92170.64
+ACC100069,CUST0053,Current,Jaipur - MI Road,2021-08-09,Active,73481.98
+ACC100070,CUST0054,Savings,Mumbai - Andheri,2015-08-20,Active,85193.93
+ACC100071,CUST0054,Savings,Delhi - Connaught Place,2016-01-15,Active,15264.68
+ACC100072,CUST0055,Savings,Kolkata - Salt Lake,2018-03-15,Inactive,38992.31
+ACC100073,CUST0056,Savings,Delhi - Connaught Place,2026-03-08,Active,556312.26
+ACC100074,CUST0056,Savings,Kochi - Marine Drive,2026-04-08,Active,43274.87
+ACC100075,CUST0057,Current,Delhi - Connaught Place,2015-11-06,Active,601979.55
+ACC100076,CUST0058,Current,Bengaluru - MG Road,2018-01-14,Active,330892.46
+ACC100077,CUST0059,Savings,Mumbai - Andheri,2016-03-20,Active,63723.76
+ACC100078,CUST0060,Savings,Delhi - Connaught Place,2025-11-14,Active,40664.22
+ACC100079,CUST0061,Savings,Hyderabad - Banjara Hills,2025-09-05,Active,232866.0
+ACC100080,CUST0061,Savings,Hyderabad - Banjara Hills,2025-10-08,Active,62339.77
+ACC100081,CUST0062,Savings,Delhi - Connaught Place,2017-06-28,Active,289144.55
+ACC100082,CUST0063,Savings,Mumbai - Andheri,2022-07-28,Inactive,38285.59
+ACC100083,CUST0064,Savings,Ahmedabad - CG Road,2018-08-14,Active,77003.42
+ACC100084,CUST0064,Savings,Ahmedabad - CG Road,2018-06-01,Active,111184.83
+ACC100085,CUST0065,Savings,Mumbai - Andheri,2023-06-21,Active,102318.33
+ACC100086,CUST0066,Savings,Bengaluru - MG Road,2015-11-07,Active,24090.64
+ACC100087,CUST0066,Savings,Bengaluru - MG Road,2015-09-15,Active,40229.01
+ACC100088,CUST0067,Savings,Bengaluru - MG Road,2022-03-18,Active,61305.07
+ACC100089,CUST0068,Savings,Mumbai - Andheri,2022-04-24,Active,33916.97
+ACC100090,CUST0069,Current,PUNE - KOREGAON PARK,2017-05-01,Active,404170.7
+ACC100092,CUST0070,Current,Mumbai - Andheri,2024-04-02,Active,37745.59
+ACC100093,CUST0071,Savings,Mumbai - Andheri,2024-12-07,Active,14404.15
+ACC100094,CUST0071,Current,Mumbai - Andheri,2024-12-11,Active,69327.23
+ACC100095,CUST0072,Current,Pune - Koregaon Park,2020-06-04,Active,244148.9
+ACC100096,CUST0073,Savings,Pune - Koregaon Park,2020-06-27,Blocked,455820.91
+ACC100097,CUST0074,Savings,Delhi - Connaught Place,2019-04-23,Active,51838.02
+ACC100098,CUST0075,Savings,Delhi - Connaught Place,2022-06-15,Active,91636.55
+ACC100099,CUST0076,Current,Delhi - Connaught Place,2019-04-18,Active,84389.6
+ACC100100,CUST0076,Savings,Delhi - Connaught Place,2019-05-03,Active,28505.36
+ACC100101,CUST0077,Savings,Delhi - Connaught Place,2016-06-24,Active,12562.8
+ACC100102,CUST0078,Current,Chennai - T Nagar,2024-08-08,Active,214162.46
+ACC100103,CUST0078,Savings,Hyderabad - Banjara Hills,2024-11-03,Active,171526.84
+ACC100104,CUST0079,Current,Delhi - Connaught Place,2017-05-11,Active,159365.74
+ACC100105,CUST0080,Savings,Bengaluru - MG Road,2021-01-02,Active,256993.94
+ACC100106,CUST0080,Current,Bengaluru - MG Road,2020-11-01,Active,262516.54
+ACC100107,CUST0081,Current,Hyderabad - Banjara Hills,2020-09-14,Blocked,212612.97
+ACC100108,CUST0082,Savings,KOCHI - MARINE DRIVE,2024-10-21,Active,116486.25
+ACC100109,CUST0082,Savings,Kochi - Marine Drive,2025-02-02,Active,113395.82
+ACC100110,CUST0083,Current,Delhi - Connaught Place,2016-07-03,Active,617247.73
+ACC100111,CUST0084,Savings,Bengaluru - MG Road,2020-03-24,Active,35533.85
+ACC100112,CUST0084,Savings,Bengaluru - MG Road,2020-05-10,Blocked,9327.81
+ACC100113,CUST0085,Savings,Bengaluru - MG Road,2018-04-13,Blocked,81086.52
+ACC100114,CUST0086,Savings,Kolkata - Salt Lake,2021-06-18,Active,42171.18
+ACC100115,CUST0087,Savings,bengaluru - mg road,2024-04-11,Active,71363.41
+ACC100116,CUST0088,Current,Mumbai - Andheri,2018-08-19,Active,982514.15
+ACC100117,CUST0089,Savings,Ahmedabad - CG Road,2021-05-11,Active,27104.16
+ACC100118,CUST0089,Savings,Hyderabad - Banjara Hills,2021-04-19,Active,145556.21
+ACC100119,CUST0090,Current,Delhi - Connaught Place,2022-10-29,Active,514669.79
+ACC100120,CUST0091,Current,Kolkata - Salt Lake,2023-04-02,Active,332588.95
+ACC100121,CUST0091,Current,Kolkata - Salt Lake,2023-05-12,Active,601184.61
+ACC100122,CUST0092,Savings,Jaipur - MI Road,2018-11-23,Active,48410.59
+ACC100123,CUST0093,Savings,Bengaluru - MG Road,2016-07-13,Active,39602.25
+ACC100124,CUST0093,Savings,Bengaluru - MG Road,2016-04-14,Active,186294.59
+ACC100125,CUST0094,Savings,Bengaluru - MG Road,2026-08-17,Blocked,139842.21
+ACC100126,CUST0095,Savings,Ahmedabad - CG Road,2019-08-24,Active,255592.67
+ACC100127,CUST0096,Savings,Ahmedabad - CG Road,2025-09-25,Active,88526.8
+ACC100128,CUST0097,Current,Bengaluru - MG Road,2026-02-17,Blocked,947144.37
+ACC100129,CUST0098,Savings,Chennai - T Nagar,2019-10-07,Active,56733.93
+ACC100130,CUST0099,Savings,Kolkata - Salt Lake,2022-10-05,Active,28161.29
+ACC100131,CUST0100,Savings,Pune - Koregaon Park,2016-01-31,Active,11691.53
+ACC100132,CUST0101,Current,Delhi - Connaught Place,2017-12-03,Active,81531.02
+ACC100133,CUST0102,Current,Bengaluru - MG Road,2021-05-15,Active,458930.08
+ACC100134,CUST0103,Current,Delhi - Connaught Place,2017-03-09,Active,58780.43
+ACC100135,CUST0103,Savings,Delhi - Connaught Place,2017-07-14,Active,48672.63
+ACC100136,CUST0104,Savings,Bengaluru - MG Road,2026-04-10,Active,486954.3
+ACC100137,CUST0105,Savings,Bengaluru - MG Road,2016-01-10,Active,156704.38
+ACC100138,CUST0106,Current,Bengaluru - MG Road,2019-03-31,Active,1101172.52
+ACC100140,CUST0107,Savings,Kolkata - Salt Lake,2017-02-22,Active,7990.61
+ACC100141,CUST0108,Current,Chennai - T Nagar,2017-03-25,Active,860047.45
+ACC100142,CUST0109,Savings,Bengaluru - MG Road,2019-10-14,Inactive,20429.84
+ACC100143,CUST0110,Current,Ahmedabad - CG Road,2017-08-03,Active,238430.03
+ACC100144,CUST0110,Savings,Ahmedabad - CG Road,2017-06-09,Active,88910.36
+ACC100145,CUST0111,Savings,Pune - Koregaon Park,2017-05-12,Active,31132.05
+ACC100146,CUST0112,Current,Bengaluru - MG Road,2018-10-16,Active,888570.93
+ACC100147,CUST0112,Savings,Bengaluru - MG Road,2018-10-09,Active,294903.59
+ACC100148,CUST0113,Savings,Kolkata - Salt Lake,2018-05-22,Active,120126.39
+ACC100149,CUST0114,Savings,Kolkata - Salt Lake,2023-07-25,Active,71214.98
+ACC100150,CUST0115,Savings,Delhi - Connaught Place,2016-08-22,Active,86880.87
+ACC100151,CUST0116,Savings,Jaipur - MI Road,2024-03-08,Active,27273.83
+ACC100152,CUST0116,Current,Jaipur - MI Road,2023-12-06,Inactive,177166.03
+ACC100153,CUST0117,Savings,Delhi - Connaught Place,2015-11-22,Active,66540.11
+ACC100154,CUST0118,Current,MUMBAI - ANDHERI,2024-04-07,Inactive,102026.76
+ACC100155,CUST0119,Savings,Bengaluru - MG Road,2017-12-18,Blocked,157045.9
+ACC100156,CUST0120,Savings,Hyderabad - Banjara Hills,2015-07-22,Inactive,20255.2
+ACC100157,CUST0120,Savings,Hyderabad - Banjara Hills,2015-06-15,Active,48626.45
+ACC100158,CUST0121,Current,Bengaluru - MG Road,2017-07-06,Active,28923.51
+ACC100159,CUST0122,Savings,Kochi - Marine Drive,2021-11-18,Inactive,114363.43
+ACC100160,CUST0122,Savings,Kochi - Marine Drive,2021-07-07,Active,142677.9
+ACC100161,CUST0123,Savings,Jaipur - MI Road,2023-08-13,Active,127920.36
+ACC100162,CUST0124,Current,Chennai - T Nagar,2022-07-02,Active,3036687.82
+ACC100163,CUST0125,Savings,Delhi - Connaught Place,2015-12-15,Active,170384.33
+ACC100164,CUST0125,Savings,Delhi - Connaught Place,2016-01-11,Active,31326.15
+ACC100165,CUST0126,Savings,Delhi - Connaught Place,2025-04-24,Active,803864.65
+ACC100166,CUST0127,Savings,Chennai - T Nagar,2026-02-03,Active,31943.18
+ACC100167,CUST0128,Savings,Ahmedabad - CG Road,2025-07-28,Inactive,148726.56
+ACC100168,CUST0129,Current,Chennai - T Nagar,2024-01-31,Active,428829.58
+ACC100169,CUST0129,Savings,Chennai - T Nagar,2023-09-24,Active,33131.82
+ACC100170,CUST0130,Current,BENGALURU - MG ROAD,2019-05-20,Active,771285.41
+ACC100171,CUST0131,Current,Chennai - T Nagar,2026-05-06,Inactive,302287.66
+ACC100172,CUST0132,Current,Kochi - Marine Drive,2021-03-05,Active,367272.42
+ACC100173,CUST0132,Current,Kochi - Marine Drive,2021-03-27,Active,119591.89
+ACC100174,CUST0133,Savings,Kolkata - Salt Lake,2021-08-18,Active,236184.85
+ACC100175,CUST0134,Current,Mumbai - Andheri,2023-08-29,Blocked,101230.55
+ACC100176,CUST0135,Savings,Chennai - T Nagar,2020-03-05,Active,14746.43
+ACC100177,CUST0135,Current,Chennai - T Nagar,2019-12-15,Active,792235.74
+ACC100178,CUST0136,Savings,Mumbai Andheri,2019-07-30,Active,49808.66
+ACC100179,CUST0136,Savings,Mumbai Andheri,2019-05-31,Active,76041.39
+ACC100180,CUST0137,Savings,Mumbai - Andheri,2026-03-01,Active,412702.08
+ACC100181,CUST0138,Savings,Mumbai - Andheri,2022-08-11,Active,203382.19
+ACC100182,CUST0139,Current,Delhi - Connaught Place,2024-11-03,Active,388262.99
+ACC100183,CUST0140,Savings,Bengaluru - MG Road,2020-11-04,Active,191553.5
+ACC100184,CUST0140,Current,Bengaluru - MG Road,2020-10-01,Active,114146.98
+ACC100185,CUST0141,Current,Delhi - Connaught Place,2015-07-08,Active,432691.26
+ACC100186,CUST0142,Savings,Delhi - Connaught Place,2020-08-28,Active,198579.22
+ACC100187,CUST0143,Savings,Hyderabad - Banjara Hills,2016-06-23,Inactive,144333.23
+ACC100188,CUST0144,Savings,Chennai - T Nagar,2017-09-12,Inactive,60856.8
+ACC100189,CUST0145,Current,Mumbai - Andheri,2024-01-05,Active,7535.1
+ACC100190,CUST0146,Savings,HYDERABAD - BANJARA HILLS,2020-12-04,Active,120761.43
+ACC100191,CUST0147,Savings,Hyderabad - Banjara Hills,2018-03-24,Active,81095.99
+ACC100192,CUST0147,Savings,Hyderabad - Banjara Hills,2018-03-23,Active,52438.78
+ACC100193,CUST0148,Savings,Delhi - Connaught Place,2024-01-08,Active,147309.16
+ACC100194,CUST0149,Current,Bengaluru - MG Road,2024-10-10,Active,279046.21
+ACC100195,CUST0149,Current,Bengaluru - MG Road,2024-08-16,Active,263961.93
+ACC100196,CUST0150,Current,Kolkata - Salt Lake,2023-02-14,Active,57801.39
+ACC100197,CUST0151,Current,Goa - Panaji,2021-02-08,Active,59077.75
+ACC100198,CUST0151,Current,Mumbai - Andheri,2021-05-24,Active,306656.17
+ACC100199,CUST0152,Savings,Delhi - Connaught Place,2026-09-25,Active,78311.63
+ACC100200,CUST0152,Current,Delhi - Connaught Place,2026-09-24,Blocked,248915.01
+ACC100201,CUST0153,Savings,Bengaluru - MG Road,2023-10-13,Inactive,84934.58
+ACC100202,CUST0153,Savings,Bengaluru - MG Road,2023-07-26,Active,105906.38
+ACC100203,CUST0154,Current,Ahmedabad - CG Road,2021-02-02,Active,226944.12
+ACC100204,CUST0155,Savings,Bengaluru - MG Road,2017-03-27,Active,84287.91
+ACC100205,CUST0156,Current,Pune - Koregaon Park,2025-10-21,Active,276648.47
+ACC100206,CUST0156,Savings,Pune - Koregaon Park,2025-08-25,Active,168799.79
+ACC100207,CUST0157,Current,Mumbai - Andheri,2019-08-25,Active,138244.63
+ACC100208,CUST0158,Current,Mumbai - Andheri,2026-07-16,Active,445858.36
+ACC100209,CUST0159,Savings,Ahmedabad - CG Road,2021-02-22,Active,129669.61
+ACC100210,CUST0160,Savings,Chennai - T Nagar,2024-06-05,Active,80407.43
+ACC100212,CUST0161,Savings,Ahmedabad - CG Road,2019-10-07,Active,101948.79
+ACC100213,CUST0162,Savings,Pune - Koregaon Park,2025-09-16,Active,159145.75
+ACC100214,CUST0163,Savings,Bengaluru - MG Road,2022-09-14,Active,27792.46
+ACC100215,CUST0164,Savings,Delhi - Connaught Place,2021-12-21,Active,77337.25
+ACC100216,CUST0165,Current,Mumbai - Andheri,2023-05-11,Active,232877.93
+ACC100217,CUST0165,Current,Mumbai - Andheri,2023-05-15,Active,121166.21
+ACC100218,CUST0166,Current,Jaipur - MI Road,2021-02-19,Active,125824.19
+ACC100219,CUST0166,Current,Jaipur - MI Road,2021-03-21,Active,54391.74
+ACC100220,CUST0167,Savings,Bengaluru - MG Road,2018-02-23,Active,27097.19
+ACC100221,CUST0168,Savings,Hyderabad - Banjara Hills,2016-11-20,Blocked,18329.57
+ACC100222,CUST0168,Savings,Hyderabad - Banjara Hills,2017-04-08,Active,41985.73
+ACC100223,CUST0169,Savings,Kolkata - Salt Lake,2017-04-03,Active,44179.33
+ACC100224,CUST0170,Current,Chennai - T Nagar,2024-02-20,Active,134974.79
+ACC100225,CUST0171,Savings,Pune - Koregaon Park,2019-06-22,Active,102197.11
+ACC100226,CUST0172,Current,Delhi - Connaught Place,2018-07-13,Blocked,185570.47
+ACC100227,CUST0172,Current,DELHI - CONNAUGHT PLACE,2018-08-04,Active,114002.83
+ACC100228,CUST0173,Current,Kolkata - Salt Lake,2021-06-15,Active,114726.38
+ACC100229,CUST0174,Current,Kochi - Marine Drive,2018-08-14,Active,79351.35
+ACC100230,CUST0175,Current,Chennai - T Nagar,2026-06-13,Active,184139.47
+ACC100231,CUST0176,Current,Mumbai - Andheri,2017-03-22,Active,181198.93
+ACC100232,CUST0177,Current,Jaipur - MI Road,2025-05-14,Active,946628.79
+ACC100233,CUST0177,Savings,Jaipur - MI Road,2025-03-21,Active,290900.47
+ACC100234,CUST0178,Savings,Ahmedabad - CG Road,2019-05-05,Active,276540.29
+ACC100235,CUST0178,Current,Ahmedabad - CG Road,2019-08-01,Active,1427332.91
+ACC100236,CUST0179,Savings,Delhi Connaught Place,2022-09-22,Active,24456.19
+ACC100237,CUST0180,Current,Mumbai - Andheri,2017-08-21,Active,402594.77
+ACC100238,CUST0181,Savings,Hyderabad - Banjara Hills,2022-02-07,Active,145066.53
+ACC100239,CUST0182,Current,Mumbai - Andheri,2019-11-16,Active,337254.91
+ACC100240,CUST0182,Current,Mumbai - Andheri,2019-09-19,Active,1489578.94
+ACC100241,CUST0183,Current,Kolkata - Salt Lake,2025-02-25,Active,2156695.44
+ACC100244,CUST0185,Savings,Kolkata - Salt Lake,2016-09-15,Active,26631.28
+ACC100245,CUST0186,Savings,Mumbai - Andheri,2023-09-05,Active,26680.2
+ACC100246,CUST0187,Current,Hyderabad - Banjara Hills,2018-08-13,Active,412586.33
+ACC100247,CUST0187,Current,Bengaluru - MG Road,2019-01-08,Active,205239.03
+ACC100248,CUST0188,Current,Bengaluru - MG Road,2024-07-17,Active,66336.49
+ACC100249,CUST0189,Savings,Bengaluru - MG Road,2025-06-27,Active,65406.58
+ACC100250,CUST0190,Savings,Jaipur - MI Road,2018-06-19,Active,101114.32
+ACC100251,CUST0191,Current,Kolkata - Salt Lake,2018-01-06,Active,510085.8
+ACC100252,CUST0192,Savings,Delhi - Connaught Place,2016-06-28,Active,66375.85
+ACC100253,CUST0192,Savings,Delhi - Connaught Place,2016-03-11,Active,57394.54
+ACC100254,CUST0193,Savings,Kolkata - Salt Lake,2023-12-04,Active,73540.17
+ACC100255,CUST0194,Current,Ahmedabad - CG Road,2026-07-20,Active,256705.57
+ACC100256,CUST0195,Savings,Pune - Koregaon Park,2026-01-26,Active,25672.61
+ACC100257,CUST0196,Savings,Bengaluru - MG Road,2023-07-03,Inactive,154813.67
+ACC100258,CUST0197,Savings,Delhi - Connaught Place,2020-09-12,Active,525073.56
+ACC100259,CUST0197,Current,Hyderabad - Banjara Hills,2020-12-01,Active,457156.18
+ACC100260,CUST0198,Savings,Bengaluru - MG Road,2017-04-02,Active,19863.16
+ACC100261,CUST0198,Savings,Bengaluru - MG Road,2017-02-09,Active,79622.95
+ACC100263,CUST0200,Current,Bengaluru MG Road,2024-11-19,Active,42349.39
+ACC100264,CUST0200,Savings,Bengaluru - MG Road,2024-08-16,Active,132366.01
