@@ -1,0 +1,170 @@
+# Banking Transaction Intelligence – Power BI Dashboard
+
+## Project Overview
+
+The Banking Transaction Intelligence project focuses on analyzing banking transactions and monitoring suspicious transaction activities using data analytics and visualization techniques.
+
+As **Member 4**, my primary responsibility was developing the interactive Power BI monitoring dashboard, implementing data modeling using a Star Schema, creating DAX measures, and preparing dashboard documentation and final presentation materials.
+
+The dashboard helps banking investigators monitor transaction patterns, analyze debit and credit flows, identify failed transactions, and understand payment mode and branch-wise transaction activities.
+
+## Dataset Description
+
+The dashboard integrates four core banking datasets:
+
+- `customer_master` – Contains customer information.
+- `account_master` – Contains bank account details.
+- `branch_master` – Contains branch information.
+- `transaction_logs` – Contains banking transaction records.
+
+**Transaction Period:** 01 October 2026 to 21 December 2026.
+
+## Data Modeling
+
+All four CSV datasets were imported into Power BI Desktop using the Get Data → Text/CSV option.
+
+Data cleaning and transformations were performed using Power Query Editor.
+
+A Star Schema data model was implemented with the following relationships:
+
+1. `customer_master[customer_id]` → `account_master[customer_id]`
+2. `branch_master[branch_name]` → `account_master[branch_name]`
+3. `account_master[account_id]` → `transaction_logs[account_id]`
+
+All relationships use a one-to-many (1:*) structure.
+
+## DAX Measures Implemented
+
+Four DAX measures were created to calculate the major banking transaction KPIs.
+
+**1. Total Transactions**
+```dax
+Total Transactions =
+DISTINCTCOUNT(transaction_logs[transaction_id])
+```
+
+**2. Total Debit**
+```dax
+Total Debit =
+CALCULATE(
+    SUM(transaction_logs[transaction_amount]),
+    transaction_logs[transaction_type] = "Debit"
+)
+```
+
+**3. Total Credit**
+```dax
+Total Credit =
+CALCULATE(
+    SUM(transaction_logs[transaction_amount]),
+    transaction_logs[transaction_type] = "Credit"
+)
+```
+
+**4. Failed Transactions**
+```dax
+Failed Transactions =
+CALCULATE(
+    DISTINCTCOUNT(transaction_logs[transaction_id]),
+    transaction_logs[transaction_status] = "Failed"
+)
+```
+
+## Dashboard KPIs
+
+The Power BI dashboard displays four important KPI cards:
+
+| KPI | Observed Value |
+|---|---:|
+| Total Transactions | 6K |
+| Total Debit | 47.15M |
+| Total Credit | 30.07M |
+| Failed Transactions | 317 |
+
+These KPIs provide an overview of transaction volume, money transferred through debit and credit transactions, and unsuccessful transaction attempts.
+
+## Dashboard Visualizations
+
+The dashboard includes the following analytical visuals:
+
+### 1. Transaction Mode Distribution
+A donut chart displays the distribution of transactions across different payment modes.
+
+- UPI – 42.1%
+- IMPS – 17.11%
+- NEFT – Approximately 16%
+- Card – Approximately 14%
+- ATM – Approximately 10%
+- Net Banking – Small fraction
+
+UPI is the most frequently used transaction mode in the analyzed dataset.
+
+### 2. Top Active Accounts
+
+A bar chart ranks bank accounts according to their transaction frequency.
+
+The highest-activity accounts include:
+
+- ACC1000231
+- ACC1000172
+- ACC1000003
+
+Interactive cross-filtering helps analyze account-level transaction activities.
+
+### 3. Branch-wise Transaction Activity
+
+A bar chart represents transaction activity across the bank's branches.
+
+The initial raw dataset contains some unmatched branch names and text formatting inconsistencies, resulting in a blank category in the visualization. These issues are expected to be addressed using the cleaned datasets.
+
+## Incident Investigation and Viva Preparation
+
+The project also includes explanations for seven banking transaction incidents:
+
+1. **Duplicate Transaction IDs:** Identify duplicate records and enforce primary key constraints.
+2. **Missing Account References:** Quarantine invalid transactions instead of silently deleting them.
+3. **Negative Transaction Amounts:** Differentiate legitimate refunds and reversals from invalid negative debit transactions.
+4. **High Transaction Frequency:** Apply Rule R03 to identify accounts performing more than 10 transactions per day.
+5. **ETL Pipeline Failure:** Resume processing from the last successful checkpoint and prevent duplicate data loads.
+6. **Database and Dashboard Count Mismatch:** Reconcile transaction counts between MySQL and Power BI.
+7. **High-Risk False Alerts:** Review detection thresholds to reduce false positives.
+
+A flagged transaction indicates the need for further investigation and does not automatically prove fraud.
+
+## Future Improvements and Integration
+
+The following improvements are planned for final team integration:
+
+- Replace raw CSV files with validated datasets from Member 1.
+- Integrate Member 3's Suspicious Activity and Risk Report.
+- Develop an additional dashboard page for risk category distribution and suspicious transaction analysis.
+- Include Rule R01–R07 breakdowns and flagged transaction details.
+- Reconcile transaction counts across Python, MySQL, and Power BI.
+
+## Technologies Used
+
+- Power BI Desktop
+- Power Query Editor
+- DAX (Data Analysis Expressions)
+- CSV Datasets
+- MySQL
+- Python
+
+## My Contribution – Member 4
+
+My contribution to this project involved:
+
+- Developing the interactive Power BI monitoring dashboard.
+- Importing and preparing banking datasets.
+- Designing the Star Schema data model.
+- Creating DAX measures for transaction KPIs.
+- Developing transaction mode, account activity, and branch activity visualizations.
+- Analyzing dashboard observations and documenting data-quality issues.
+- Preparing incident investigation explanations and viva answers.
+- Supporting final dashboard integration and project presentation.
+
+## Conclusion
+
+The Banking Transaction Intelligence dashboard provides an interactive way to monitor and analyze banking transaction activities. By combining data modeling, DAX calculations, KPI monitoring, and visual analytics, the dashboard helps identify unusual transaction patterns and supports data-driven banking investigations.
+
+**Project Role:** Member 4 – Power BI Dashboard Development, Data Modeling, DAX Measures, and Documentation.
