@@ -212,18 +212,12 @@ Open the `.pbix` file in the `dashboard/` folder when available.
 - Advanced customer risk profiling.
 - Integration with live banking data sources.
 
-## ⚠️ Disclaimer
+Conclusion
+Banking Transaction Intelligence demonstrates the effective application of data analytics and database technologies in banking transaction monitoring. By integrating Python-based data preprocessing, MySQL database management, SQL-driven transaction investigation, and Power BI visualization, the project provides a structured approach to analyzing financial transaction patterns and identifying potentially suspicious activities.
 
-This project is developed for educational and analytical purposes. The suspicious activity rules are illustrative and should not be treated as definitive fraud detection or financial compliance decisions.
+The project highlights how raw banking data can be transformed into meaningful insights through systematic data cleaning, transaction analysis, and risk assessment. It also establishes a foundation for further enhancements, including machine learning-based anomaly detection and real-time transaction monitoring.
 
----
+Overall, this project emphasizes the role of data-driven analytical solutions in strengthening transaction monitoring, supporting informed decision-making, and improving risk awareness in the banking domain
 
-<p align="center">
 
-**Banking Transaction Intelligence**
 
-*Turning Banking Data into Meaningful Insights.*
-
-Developed with ❤️ by Team Banking Transaction Intelligence
-
-</p>
