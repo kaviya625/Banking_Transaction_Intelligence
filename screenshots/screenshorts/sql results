@@ -1,0 +1,191 @@
+# SQL Results and Analysis Explanation
+
+## 1. Introduction
+
+The SQL analysis module of the Banking Transaction Intelligence project is designed to investigate banking transactions, analyze financial activity, identify unusual transaction patterns, and assess potential risks.
+
+MySQL is used to store and manage the cleaned banking datasets, while SQL queries are used to perform transaction investigation and suspicious activity detection.
+
+## 2. Database Overview
+
+The project uses a MySQL database named `banking_intelligence`, consisting of four relational tables:
+
+| Table | Description |
+|---|---|
+| customers | Stores customer information |
+| accounts | Stores banking account details |
+| branches | Stores branch information |
+| transactions | Stores banking transaction records |
+
+The database establishes relationships between customers, accounts, and transactions using primary and foreign keys.
+
+## 3. SQL Execution Modules
+
+### 3.1 Database Creation
+
+**File:** `01_create_database.sql`
+
+Creates the `banking_intelligence` database and selects it for subsequent operations.
+
+**Result:** The database is created or selected successfully.
+
+### 3.2 Table Creation
+
+**File:** `02_create_tables.sql`
+
+Creates the four relational tables:
+
+- Customers
+- Branches
+- Accounts
+- Transactions
+
+Primary keys ensure unique records, while foreign keys maintain relationships between related tables.
+
+**Result:** The database tables are created with the defined structure.
+
+### 3.3 Data Loading
+
+**File:** `03_load_data.sql`
+
+Defines the expected dataset import order and provides queries to check the number of records in each table.
+
+Recommended import order:
+
+1. Customers
+2. Branches
+3. Accounts
+4. Transactions
+
+**Result:** Record counts can be checked after importing the cleaned CSV files through MySQL Workbench.
+
+### 3.4 Data Validation
+
+**File:** `04_data_validation.sql`
+
+Validates the imported data using SQL queries.
+
+Checks include:
+
+- Total record counts.
+- Duplicate customer identifiers.
+- Duplicate account identifiers.
+- Duplicate transaction identifiers.
+- Accounts without matching customers.
+- Transactions without matching accounts.
+- Invalid transaction amounts.
+- Missing transaction dates.
+- Transaction status distribution.
+
+**Result:** Helps verify database consistency and identify records requiring further investigation.
+
+## 4. Transaction Investigation
+
+**File:** `05_transaction_investigation.sql`
+
+This module analyzes banking transaction behaviour using SQL aggregation and filtering.
+
+| Analysis | Explanation |
+|---|---|
+| Total Transactions | Calculates the total number of transaction records |
+| Total Transaction Value | Calculates the sum of transaction amounts |
+| Account-wise Analysis | Identifies transaction activity for each account |
+| Top 10 Accounts | Finds accounts with the highest transaction value |
+| Debit and Credit Analysis | Compares transaction counts and values by type |
+| Payment Mode Analysis | Examines transactions by payment mode |
+| Failed Transactions | Identifies unsuccessful transactions |
+| High-Value Transactions | Identifies transactions of ₹50,000 or above |
+| Daily Trend | Analyzes transaction activity by date |
+| Monthly Trend | Examines monthly transaction patterns |
+| Location Analysis | Analyzes transaction activity by location |
+| Status Distribution | Summarizes transaction statuses |
+
+**Result:** Provides an overview of transaction volume, value, payment behaviour, and transaction trends.
+
+## 5. Suspicious Activity Detection
+
+**File:** `06_suspicious_activity_rules.sql`
+
+Rule-based SQL queries are used to identify potentially unusual banking activities.
+
+| Rule | Detection Criteria | Risk Level |
+|---|---|---|
+| High-Value Transactions | Transactions of ₹50,000 or above | High alert |
+| High Daily Frequency | More than 10 transactions per account per day | High |
+| Rapid Transactions | Multiple transactions within 10 minutes | Medium |
+| Inactive Account Activity | Transactions linked to inactive, blocked, or closed accounts | High |
+| Repeated Failed Transactions | Three or more failed transactions per account | Medium |
+| Unusual Transaction Amount | Transaction exceeding three times the account average | Medium |
+
+**Result:** Identifies transactions and account activities that may require additional investigation.
+
+## 6. Risk Analysis
+
+**File:** `07_risk_analysis.sql`
+
+The risk analysis module summarizes transaction activity based on predefined risk criteria.
+
+The analysis includes:
+
+- Transaction-level risk classification.
+- Account-wise risk summary.
+- Overall transaction risk distribution.
+- Customer-wise transaction risk summary.
+- Failed transaction risk analysis.
+- Daily high-risk transaction trends.
+
+The risk classification logic uses the following thresholds:
+
+| Risk Level | Criteria |
+|---|---|
+| High | Transactions of ₹100,000 or above, inactive or blocked account activity, and more than 10 transactions per day |
+| Medium | Transactions from ₹50,000 to below ₹100,000, rapid transactions, repeated failures, and unusually high transaction amounts |
+| Low | Transactions that do not meet the defined medium- or high-risk criteria |
+
+**Result:** Provides a structured overview of transaction risk across accounts and customers.
+
+## 7. Overall SQL Workflow
+
+```text
+MySQL Database Creation
+          |
+          v
+      Table Creation
+          |
+          v
+      Data Loading
+          |
+          v
+     Data Validation
+          |
+          v
+ Transaction Investigation
+          |
+          v
+ Suspicious Activity Detection
+          |
+          v
+       Risk Analysis
+          |
+          v
+     Analytical Results
+```
+
+## 8. Expected Analytical Outcomes
+
+The SQL analysis supports the identification of:
+
+- High-value financial transactions.
+- Accounts with unusually frequent activity.
+- Rapid transaction patterns.
+- Failed transaction behaviour.
+- Activities associated with inactive accounts.
+- Accounts and customers requiring further review.
+
+SQL query results can also be used as a source for Power BI dashboard development.
+
+## 9. Conclusion
+
+The SQL module provides an important analytical foundation for the Banking Transaction Intelligence project. Through database validation, transaction investigation, rule-based suspicious activity detection, and risk analysis, SQL helps convert structured banking records into meaningful analytical results.
+
+The generated results support transaction monitoring and help identify activities that may require further investigation. Risk flags are analytical indicators and do not independently confirm fraudulent activity.
